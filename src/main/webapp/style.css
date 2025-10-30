@@ -1,0 +1,193 @@
+/* Home.html  */
+ .main-layout-container {
+            display: flex; 
+            height: 450px; 
+            width: 90%;
+            margin: 0 auto; 
+            border: 1px solid #ccc; 
+        }
+
+       
+        .side-menu {
+            flex: 0 0 180px; 
+            padding: 20px;
+            background-color: #f0f0f0; 
+            border-right: 1px solid #ccc;
+            display: flex;
+            flex-direction: column; 
+            gap: 10px; 
+        }
+        
+        .side-menu .homeAnchor button {
+            width: 100%;
+            padding: 10px;
+        }
+            .content-panel {
+            flex-grow: 1; 
+            padding: 20px;
+        }
+
+        .content-panel iframe {
+            width: 100%;
+            height: 100%; 
+            border: none;
+        }
+/* ----------------------------------------------------------------------------- */
+.HomeBody{
+    background-color: rgba(248, 255, 53, 0.137);
+}
+.homeAnchor{
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center ;
+}
+button{
+    width: 100px;
+    height: 50px;
+    margin-top: 20px;
+    border-radius: 30px;
+    background-color: aqua;
+}
+footer{
+    margin-top: 200px;
+}
+marquee{
+    background-color: aquamarine;
+}
+/* ----------------------------------------------------------------------------- */
+/*addForm*/
+.addFormBox{
+    background-color: rgb(184, 250, 200);
+    width: 600px;
+    
+    margin-top: 50px;
+    border-radius: 30px;
+}
+.add{
+    background-color: rgb(141, 200, 252);
+}
+.addFormBody{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(242, 0, 255, 0.255);
+}
+  /* ----------------------------------------------------------------------------- */
+  
+  /*searchForm.html*/
+  .searchFormBox{
+    background-color: rgb(250, 184, 184);
+    width: 600px;
+    height: 300px;
+    margin-top: 50px;
+    border-radius: 30px;
+}
+.Search{
+    background-color: rgb(141, 200, 252);
+}
+.searchFormBody{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 255, 166, 0.233);
+}
+/* ----------------------------------------------------------------------------- */
+/*updateForm.html*/
+
+.updateFormBox{
+    background-color: rgb(190, 190, 190);
+    width: 600px;
+    height: 300px;
+    margin-top: 50px;
+    border-radius: 30px;
+}
+.Update{
+    background-color: rgb(141, 200, 252);
+}
+.updateFormBody{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 242, 255, 0.922);
+}
+/* ----------------------------------------------------------------------------- */
+
+/*deleteForm*/
+.deleteFormBox{
+    background-color: rgb(244, 255, 175);
+    width: 600px;
+    height: 300px;
+    margin-top: 50px;
+    border-radius: 30px;
+}
+.Delete{
+    background-color: rgb(141, 200, 252);
+}
+.deleteFormBody{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(161, 154, 255);
+}
+
+/* ----------------------------------------------------------------------------- */
+
+/*exist.html*/
+
+.ExistBody{
+    background-color: rgba(0, 8, 255, 0.307);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.ExistBox{
+    color: red;
+    font-size: 2rem;
+}
+/* ----------------------------------------------------------------------------- */
+/*notexisted.html*/
+.NotExistBody{
+    background-color: rgba(0, 8, 255, 0.307);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.NotExistBox{
+    color: rgb(255, 217, 0);
+    font-size: 2rem;
+}
+
+/* ----------------------------------------------------------------------------- */
+
+/*success.html*/
+.SuccessBody{
+    background-color: rgba(51, 0, 255, 0.067);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.SuccessBox{
+    color: rgb(60, 255, 0);
+    font-size: 2rem;
+}
+
+/* ----------------------------------------------------------------------------- */
+
+/*failure.html*/
+.FailureBody{
+    background-color: rgba(225, 255, 0, 0.078);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.FailureBox{
+    color: rgb(255, 0, 0);
+    font-size: 2rem;
+}
+
+/* ----------------------------------------------------------------------------- */
